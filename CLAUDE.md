@@ -15,6 +15,7 @@ npm run build        # Build production site to ./dist/
 npm run preview      # Preview production build locally
 npm run astro        # Run Astro CLI commands
 npm run check        # Type-check .astro and .ts files (also runs in CI)
+npm run fallow       # Find dead code, unused dependencies, duplication and complexity (also runs in CI)
 ```
 
 ### Testing

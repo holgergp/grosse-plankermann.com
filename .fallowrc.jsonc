@@ -1,0 +1,9 @@
+{
+  "$schema": "./node_modules/fallow/schema.json",
+  "health": {
+    // CRAP scores need unit test coverage. This repo only has Playwright tests,
+    // so fallow would assume 0% and flag any function with four branches.
+    // The cyclomatic and cognitive complexity limits still apply.
+    "maxCrap": 0,
+  },
+}
