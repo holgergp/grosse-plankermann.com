@@ -47,7 +47,7 @@ npm run test:e2e:update-screenshots  # Regenerate screenshot baselines in the CI
 - **Styling**: Tailwind CSS v4 (using @tailwindcss/vite plugin)
 - **Font**: Geist (Google Fonts)
 - **TypeScript**: Strict mode enabled
-- **Node Version**: 24 (specified in `.nvmrc`, used by CI and Netlify)
+- **Node Version**: 26 (specified in `.nvmrc`, used by CI and Netlify)
 
 ### Project Structure
 ```
