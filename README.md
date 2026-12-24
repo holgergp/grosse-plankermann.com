@@ -36,6 +36,9 @@ npm run build
 
 # Preview production build locally
 npm run preview
+
+# Type-check .astro and .ts files
+npm run check
 ```
 
 ## Deployment

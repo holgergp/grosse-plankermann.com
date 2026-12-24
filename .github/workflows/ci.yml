@@ -22,6 +22,8 @@ jobs:
       - run: npm ci
       - name: Prettier
         run: npx prettier --check .
+      - name: Type check
+        run: npm run check
       - name: Build
         run: npm run build
 
