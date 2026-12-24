@@ -15,6 +15,7 @@ npm run build        # Build production site to ./dist/
 npm run preview      # Preview production build locally
 npm run astro        # Run Astro CLI commands
 npm run check        # Type-check .astro and .ts files (also runs in CI)
+npm run lint         # Lint with oxlint, type-aware: catches e.g. missing awaits in tests (also runs in CI)
 npm run format       # Format with oxfmt (also runs on staged files via the pre-commit hook)
 npm run format:check # Check formatting (runs in CI)
 ```

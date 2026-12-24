@@ -40,6 +40,9 @@ npm run preview
 # Type-check .astro and .ts files
 npm run check
 
+# Lint with oxlint
+npm run lint
+
 # Format with oxfmt
 npm run format
 ```
