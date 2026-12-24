@@ -48,7 +48,7 @@ npm run test:e2e:update-screenshots  # Regenerate screenshot baselines in the CI
 - **Styling**: Tailwind CSS v4 (using @tailwindcss/vite plugin)
 - **Font**: Geist (Google Fonts)
 - **TypeScript**: Strict mode enabled
-- **Node Version**: 26 (specified in `.nvmrc`, used by CI and Netlify)
+- **Node Version**: 26 (`.nvmrc` for CI and Netlify, `statichost.yml` for production; keep both in sync)
 
 ### Project Structure
 ```
@@ -71,6 +71,7 @@ npm run test:e2e:update-screenshots  # Regenerate screenshot baselines in the CI
 │   └── astro-migration-plan.md   # Original migration plan from WordPress
 ├── astro.config.mjs              # Astro configuration with sitemap
 ├── netlify.toml                  # Netlify deployment config
+├── statichost.yml                # Production build config (Docker image, command)
 └── tsconfig.json                 # TypeScript config (strict mode)
 ```
 

@@ -52,7 +52,7 @@ The site is hosted on [statichost.eu](https://statichost.eu) (European hosting) 
 - **Domain**: [grosse-plankermann.com](https://grosse-plankermann.com)
 - **Build command**: `npm run build`
 - **Publish directory**: `dist`
-- **Node version**: 26 (from `.nvmrc`)
+- **Node version**: 26 (Docker image in `statichost.yml`; keep in sync with `.nvmrc`)
 - **Deployment**: Push to main branch triggers GitHub webhook to statichost.eu for automatic build and deployment
 
 ### Preview Deployments
