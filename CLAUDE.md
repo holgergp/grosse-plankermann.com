@@ -14,6 +14,7 @@ npm run dev          # Start dev server at localhost:4321
 npm run build        # Build production site to ./dist/
 npm run preview      # Preview production build locally
 npm run astro        # Run Astro CLI commands
+npm run check        # Type-check .astro and .ts files (also runs in CI)
 ```
 
 ### Testing
