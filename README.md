@@ -39,6 +39,9 @@ npm run preview
 
 # Type-check .astro and .ts files
 npm run check
+
+# Format with oxfmt
+npm run format
 ```
 
 ## Deployment
