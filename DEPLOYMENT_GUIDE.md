@@ -201,7 +201,7 @@ Once connected to GitHub, Netlify will:
 **Build fails on Netlify:**
 - Check build logs in Netlify dashboard
 - Ensure all dependencies are in package.json
-- Verify Node version matches `.nvmrc` (v24)
+- Verify Node version matches `.nvmrc` (v26)
 
 **DNS not propagating:**
 - Check with: `dig grosse-plankermann.com`
