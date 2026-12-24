@@ -11,7 +11,8 @@
     "prepare": "husky",
     "test:e2e": "playwright test",
     "test:e2e:container": "./scripts/playwright-container.sh",
-    "test:e2e:update-screenshots": "./scripts/playwright-container.sh tests/pages.spec.ts --update-snapshots"
+    "test:e2e:update-screenshots": "./scripts/playwright-container.sh tests/pages.spec.ts --update-snapshots",
+    "fallow": "fallow --fail-on-findings"
   },
   "dependencies": {
     "@astrojs/sitemap": "3.7.7",
@@ -23,6 +24,7 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@playwright/test": "1.66.0",
+    "fallow": "4.0.0",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
     "prettier": "3.10.2",

@@ -24,6 +24,9 @@ jobs:
         run: npx prettier --check .
       - name: Type check
         run: npm run check
+      # Runs after the type check, which generates the .astro/ types fallow reads
+      - name: Fallow
+        run: npm run fallow
       - name: Build
         run: npm run build
 
